@@ -1,0 +1,22 @@
+{
+    "name": "PGL Scraper Environment",
+    "image": "mcr.microsoft.com/devcontainers/python:3.11",
+    "features": {
+        "ghcr.io/devcontainers/features/node-js:1": {}
+    },
+    "postCreateCommand": "pip install -r requirements.txt && playwright install --with-deps chromium",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-python.vscode-pylance"
+            ],
+            "settings": {
+                "python.analysis.diagnosticSeverityOverrides": {
+                    "reportMissingImports": "none",
+                    "reportMissingModuleSource": "none"
+                }
+            }
+        }
+    }
+}
