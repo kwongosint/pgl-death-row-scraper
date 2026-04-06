@@ -1,0 +1,491 @@
+state,name,id,race_sex,county
+Alabama,"BUSH, WILLIAM",0000Z412,B,HOLMAN PRISON
+Alabama,"NICKS, HARRY",0000Z444,B,HOLMAN PRISON
+Alabama,"MCGAHEE, EARL JEROME",0000Z466,B,HOLMAN PRISON
+Alabama,"WINDSOR, HARVEY LEE",0000Z498,W,HOLMAN PRISON
+Alabama,"FREEMAN, DAVID",0000Z506,W,HOLMAN PRISON
+Alabama,"SOCKWELL, MICHAEL ANTHONY",0000Z515,B,HOLMAN PRISON
+Alabama,"STEWART, CHARLES RANDALL",0000Z524,W,HOLMAN PRISON
+Alabama,"JENKINS, MARK ALLEN",0000Z527,W,HOLMAN PRISON
+Alabama,"RIEBER, JEFFERY DAY",0000Z540,W,HOLMAN PRISON
+Alabama,"TRAVIS, WAYNE HOLLEMAN",0000Z548,W,HOLMAN PRISON
+Alabama,"TAYLOR, MICHAEL SHANNON",0000Z549,W,HOLMAN PRISON
+Alabama,"BARBOUR, CHRISTOPHER D",0000Z556,W,HOLMAN PRISON
+Alabama,"DAVIS, JIMMY",0000Z557,B,HOLMAN PRISON
+Alabama,"BURGESS, ALONZO LYDELL",0000Z559,B,HOLMAN PRISON
+Alabama,"ROBERTS, DAVID LEE",0000Z560,W,HOLMAN PRISON
+Alabama,"PERKINS, ROY EDWARD",0000Z564,W,HOLMAN PRISON
+Alabama,"BURGESS, WILLIE JR",0000Z568,B,HOLMAN PRISON
+Alabama,"CLEMMONS, EUGENE MILTON II",0000Z570,B,HOLMAN PRISON
+Alabama,"GEORGE, LARRY DONALD",0000Z571,B,HOLMAN PRISON
+Alabama,"INGRAM, ROBERT SHAWN",0000Z581,B,HOLMAN PRISON
+Alabama,"SMITH, COREY SCHIROD",0000Z584,B,HOLMAN PRISON
+Alabama,"BAKER, BOBBY JR",0000Z587,B,HOLMAN PRISON
+Alabama,"SNEED, ULYSSES CHARLES",0000Z590,B,HOLMAN PRISON
+Alabama,"MACK, ALBERT III",0000Z595,B,HOLMAN PRISON
+Alabama,"MCGOWAN, JAMES WILLIAM",0000Z602,W,HOLMAN PRISON
+Florida,"Rose, James",011225,WM,HILLSBOROUGH
+Florida,"Phillips, Harry",008035,BM,MIAMI-DADE
+Florida,"Zeigler, William",053948,WM,DUVAL
+Florida,,,,DUVAL
+Florida,"Sireci, Henry",056338,WM,ORANGE
+Florida,"Lucas, Harold",058279,WM,LEE
+Florida,"Hitchcock, James",058293,WM,ORANGE
+Florida,"Thompson, William",053779,WM,MIAMI-DADE
+Florida,"Scott, Paul",071615,WM,PALM BEACH
+Florida,"Jackson, Etheria",072847,BM,DUVAL
+Florida,"Quince, Kenneth",075812,BM,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,"Robertson, James",322534,WM,CHARLOTTE
+Florida,"Lightbourn, Ian",078081,BM,MARION
+Florida,"Blanco, Omar",084582,WM,BROWARD
+Florida,"Pace, Bruce",084643,BM,SANTA ROSA
+Florida,"Byrd, Milford",085488,WM,HILLSBOROUGH
+Florida,"Rose, Milo",090411,WM,PINELLAS
+Florida,"Wright, Joel",749768,WM,PUTNAM
+Florida,"Smith, Derrick",490606,BM,PINELLAS
+Florida,"Walton, Jason",093268,WM,PINELLAS
+Florida,"Puiatti, Carl",716927,WM,PASCO
+Florida,"Muehleman, Jeffrey",094506,WM,PINELLAS
+Florida,"Kokal, Gregory",072002,WM,DUVAL
+Florida,"Mckenzie, Norman",648711,WM,ST. JOHNS
+Florida,,,,ST. JOHNS
+Florida,"Nixon, Joe",910610,BM,LEON
+Florida,"Rhodes, Richard",099269,WM,PINELLAS
+Florida,"Marshall, Matthew",648254,BM,MARTIN
+Florida,"Rodriguez, Manolo",073283,HM,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,"Harvey, Harold",102992,WM,INDIAN RIVER
+Florida,,,,INDIAN RIVER
+Florida,"Stewart, Kenneth",479774,WM,HILLSBOROUGH
+Florida,"Reed, Grover",105661,WM,DUVAL
+Florida,"Davis, Mark",106014,WM,PINELLAS
+Florida,"Brown, Paul",019762,WM,HILLSBOROUGH
+Florida,"Rivera, Michael",640779,WM,BROWARD
+Florida,"Dailey, James",108509,WM,PINELLAS
+Florida,"Reaves, William",040002,BM,INDIAN RIVER
+Florida,"Occhicone, Dominick",226426,WM,PASCO
+Florida,"Sochor, Dennis",639131,WM,BROWARD
+Florida,"Freeman, John",072746,WM,DUVAL
+Florida,"Anderson, Richard",042115,WM,HILLSBOROUGH
+Florida,"Jones, Randall",111508,WM,PUTNAM
+Florida,"Burns, Daniel",111918,BM,MANATEE
+Florida,"Duckett, James",112232,WM,LAKE
+Florida,"Derrick, Samuel",097494,WM,PASCO
+Florida,"Ponticelli, Anthony",112967,WM,MARION
+Florida,"Taylor, Perry",086160,BM,HILLSBOROUGH
+Florida,"Shere, Richard",116320,WM,HERNANDO
+Florida,"Hodges, George",117157,WM,HILLSBOROUGH
+Florida,"Watts, Tony",286020,BM,DUVAL
+Florida,"Pietri, Noberto",096867,HM,PALM BEACH
+Florida,"Peterka, Daniel",119773,WM,OKALOOSA
+Florida,"Rodriguez, Juan",394141,HM,MIAMI-DADE
+Florida,"Cox, Allen",188854,WM,LAKE
+Florida,"Atwater, Jeffrey",120467,WM,PINELLAS
+Florida,"Fotopoulos, Konstantin",616550,WM,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,"Guardado, Jesse",324342,WM,WALTON
+Florida,"Lawrence, Gary",039763,WM,SANTA ROSA
+Florida,"Clark, Ronald",812974,WM,DUVAL
+Florida,"Trepal, George",121965,WM,POLK
+Florida,"Griffin, Michael",182543,WM,MIAMI-DADE
+Florida,"Lowe, Rodney",699349,BM,INDIAN RIVER
+Florida,"Stein, Steven",122551,WM,DUVAL
+Florida,"Sweet, William",100063,BM,DUVAL
+Florida,"Johnson, Emanuel",338043,BM,SARASOTA
+Florida,,,,SARASOTA
+Florida,"Mungin, Anthony",288322,BM,DUVAL
+Florida,"Taylor, Steven",288500,WM,DUVAL
+Florida,"Willacy, Chadwick",707742,BM,BREVARD
+Florida,"Melton, Antonio",217358,BM,ESCAMBIA
+Florida,"Krawczuk, Anton",721842,WM,LEE
+Florida,"Suggs, Ernest",220267,WM,WALTON
+Florida,"Johnson, Ronnie",440701,BM,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,"Whitton, Gary",936283,WM,WALTON
+Florida,"Jones, Harry",062368,BM,LEON
+Florida,"Fennie, Alfred",490989,BM,HERNANDO
+Florida,"Spencer, Dusty",321031,WM,ORANGE
+Florida,"Marquard, John",122995,WM,ST. JOHNS
+Florida,"Bogle, Brett",110365,WM,HILLSBOROUGH
+Florida,"Cumming-el, F",120190,BM,MIAMI-DADE
+Florida,"Orme, Roderick",726848,WM,BAY
+Florida,"Robinson, Michael",713735,WM,ORANGE
+Florida,"Reese, John",123069,BM,DUVAL
+Florida,"Hunter, James",115624,BM,VOLUSIA
+Florida,"Franklin, Quawn",268130,BM,LAKE
+Florida,"Consalvo, Robert",941687,WM,BROWARD
+Florida,"Hartley, Kenneth",318987,BM,DUVAL
+Florida,"* Merck, Troy",118167,WM,PINELLAS
+Florida,,,,PASCO
+Florida,,,,MARION
+Florida,,,,LAKE
+Florida,,,,LAKE
+Florida,,,,LAKE
+Florida,,,,LAKE
+Florida,"Moore, Thomas",116335,BM,DUVAL
+Florida,"Sliney, Jack",905288,WM,CHARLOTTE
+Florida,"Morton, Alvin",309066,WM,PASCO
+Florida,,,,PASCO
+Florida,"Hall, Enoch",214353,BM,VOLUSIA
+Florida,"Bishop, Richard",096683,WM,UNION
+Florida,,,,UNION
+Florida,"Williamson, Dana",048606,WM,BROWARD
+Florida,"Thomas, William",311509,WM,DUVAL
+Florida,"Foster, Jermaine",310094,BM,ORANGE
+Florida,,,,ORANGE
+Florida,"Franqui, Leonardo",445903,WM,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,"San martin, Pablo",445904,WM,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,"Gonzalez, Ricardo",123763,HM,MIAMI-DADE
+Florida,"Fletcher, Thomas",665786,WM,SANTA ROSA
+Florida,"Damren, Floyd",061360,WM,CLAY
+Florida,"Lott, Ken",026985,WM,ORANGE
+Florida,"Davis, Toney",300807,BM,DUVAL
+Florida,"Mendoza, Marbel",450307,WM,MIAMI-DADE
+Florida,"Whitfield, Ernest",764970,BM,SARASOTA
+Florida,"Gordon, Robert",123911,BM,PINELLAS
+Florida,"Mcdonald, Meryl",180399,BM,PINELLAS
+Florida,"Knight, Ronald",610979,WM,PALM BEACH
+Florida,"Raleigh, Bobby",124052,WM,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,"Alston, Pressley",709795,BM,DUVAL
+Florida,"Nelson, Joshua",989102,WM,LEE
+Florida,"Guzman, James",395352,HM,VOLUSIA
+Florida,"Trease, Robert",124346,WM,SARASOTA
+Florida,"Holland, Albert",122651,BM,BROWARD
+Florida,"Doty, Wayne",375690,WM,BRADFORD
+Florida,"Lukehart, Andrew",391485,WM,DUVAL
+Florida,"* Smith, Sean",X06883,BM,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,"Mansfield, Scott",124460,WM,OSCEOLA
+Florida,"Stephens, Jason",124493,BM,DUVAL
+Florida,"Beasley, Curtis",356054,WM,POLK
+Florida,"Foster, Kevin",Y01561,WM,LEE
+Florida,"Miller, David",J08118,BM,DUVAL
+Florida,"Francis, Carlton",W08567,BM,PALM BEACH
+Florida,,,,PALM BEACH
+Florida,"* Woodel, Thomas",H06832,WM,POLK
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,"Jeffries, Sonny",X18736,WM,ORANGE
+Florida,"Morris, Robert",550026,BM,POLK
+Florida,"Overton, Thomas",911193,WM,MONROE
+Florida,,,,MONROE
+Florida,"* Huggins, John",059121,WM,ORANGE
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,BREVARD
+Florida,,,,SEMINOLE
+Florida,,,,SEMINOLE
+Florida,,,,SEMINOLE
+Florida,,,,SEMINOLE
+Florida,,,,ORANGE
+Florida,,,,ORANGE
+Florida,,,,OSCEOLA
+Florida,,,,OSCEOLA
+Florida,,,,SEMINOLE
+Florida,,,,SEMINOLE
+Florida,"Conahan, Daniel",Y02046,WM,CHARLOTTE
+Florida,"Hertz, Guerry",567668,WM,WAKULLA
+Florida,,,,WAKULLA
+Florida,"Ault, Howard",664697,WM,BROWARD
+Florida,,,,BROWARD
+Florida,"* Nelson, Micah",535168,BM,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,"Brown, Paul",V02093,WM,VOLUSIA
+Florida,"Spann, Anthony",347463,BM,MARTIN
+Florida,"Lawrence, Jonathan",898522,WM,SANTA ROSA
+Florida,"Philmore, Lenard",314648,BM,MARTIN
+Florida,"Crain, Willie",096344,WM,HILLSBOROUGH
+Florida,"Rodgers, Jeremiah",123101,WM,SANTA ROSA
+Florida,"Anderson, Fred",218693,BM,LAKE
+Florida,"Eaglin, Dwight",166224,WM,CHARLOTTE
+Florida,,,,CHARLOTTE
+Florida,"* Conde, Rory",M25274,WM,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,"Gill, Ricardo",105559,WM,UNION
+Florida,"Johnston, Ray",927442,WM,HILLSBOROUGH
+Florida,"Dessaure, Kenneth",R05023,BM,PINELLAS
+Florida,"Rogers, Shawn",166626,BM,SANTA ROSA
+Florida,"Wright, Tavares",H10118,BM,POLK
+Florida,,,,POLK
+Florida,"Boyd, Lucious",699893,BM,BROWARD
+Florida,"Everett, Paul",Q13157,WM,BAY
+Florida,"* Seibert, Michael",105669,WM,MIAMI-DADE
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,"Murray, Gerald",291140,WM,DUVAL
+Florida,"Allen, Scottie",B01314,WM,WAKULLA
+Florida,"Reynolds, Michael",324170,WM,SEMINOLE
+Florida,,,,SEMINOLE
+Florida,"Wells, William",326252,WM,BRADFORD
+Florida,"Taylor, William",111640,WM,HILLSBOROUGH
+Florida,"Hojan, Gerhard",L49959,WM,BROWARD
+Florida,,,,BROWARD
+Florida,"Poole, Mark",H12548,BM,POLK
+Florida,"* Rigterink, Thomas",H23012,WM,POLK
+Florida,,,,POLK
+Florida,"Bevel, Thomas",J29642,BM,DUVAL
+Florida,,,,DUVAL
+Florida,"Carter, Pinkney",127513,WM,DUVAL
+Florida,,,,DUVAL
+Florida,"Mosley, John",J30192,BM,DUVAL
+Florida,"Bailey, Robert",128135,WM,BAY
+Florida,"Hunter, Jerone",V26165,BM,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,"Victorino, Troy",898405,HM,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,"Knight, Richard",L36345,BM,BROWARD
+Florida,,,,BROWARD
+Florida,"Boatman, Leo",129327,WM,BRADFORD
+Florida,"Santiagogonzalez, Angel",167421,HM,UNION
+Florida,"Jackson, Michael",J34141,WM,DUVAL
+Florida,,,,DUVAL
+Florida,"Brant, Charles",588873,WM,HILLSBOROUGH
+Florida,"Abdool, Dane",130335,WM,ORANGE
+Florida,"* Banks, Donald",J29603,BM,DUVAL
+Florida,,,,DUVAL
+Florida,,,,DUVAL
+Florida,,,,DUVAL
+Florida,"* Kirkman, Vahteice",165328,BM,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,,,,BREVARD
+Florida,"Allred, Andrew",130930,WM,SEMINOLE
+Florida,,,,SEMINOLE
+Florida,"Mccray, Gary",J01369,BM,CLAY
+Florida,,,,CLAY
+Florida,,,,CLAY
+Florida,,,,CLAY
+Florida,"Silvia, William",512579,WM,SEMINOLE
+Florida,"Woodbury, Michael",124356,WM,OKEECHOBEE
+Florida,"Noetzel, Barry",378912,WM,LAFAYETTE
+Florida,"Fletcher, Timothy",V14470,WM,PUTNAM
+Florida,"Russ, David",358986,WM,SEMINOLE
+Florida,"* Altersberger, Joshua",131596,BM,HIGHLANDS
+Florida,"Bright, Raymond",200047,BM,DUVAL
+Florida,,,,DUVAL
+Florida,"* Martin, David",J30258,WM,CLAY
+Florida,,,,CLAY
+Florida,,,,CLAY
+Florida,,,,CLAY
+Florida,"Sanchez-torrez, Hector",J40507,HM,CLAY
+Florida,"Kaczmar, Leo",J20499,WM,CLAY
+Florida,"* Gonzalez, Leonard",768915,WM,ESCAMBIA
+Florida,,,,ESCAMBIA
+Florida,,,,ESCAMBIA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,SANTA ROSA
+Florida,,,,ESCAMBIA
+Florida,,,,ESCAMBIA
+Florida,,,,ESCAMBIA
+Florida,"Hilton, Gary",133897,WM,LEON
+Florida,"Davis, Leon",H27248,BM,POLK
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,"Wilcox, Darious",444904,BM,BROWARD
+Florida,"Newberry, Rodney",120774,BM,DUVAL
+Florida,"Herard, James",L88290,BM,BROWARD
+Florida,"Marquardt, Bill",U44139,WM,SUMTER
+Florida,,,,SUMTER
+Florida,"Sparre, David",J46231,WM,DUVAL
+Florida,"* Calhoun, Johnny",Q26629,WM,HOLMES
+Florida,,,,HOLMES
+Florida,"Brown, Tina",155917,BF,ESCAMBIA
+Florida,"Middleton, Dale",801152,WM,OKEECHOBEE
+Florida,"Davis, William",H17413,WM,SEMINOLE
+Florida,"* Lebron, Joel",135556,BM,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,"Smith, Delmer",135769,WM,MANATEE
+Florida,"Mullens, Khadafy",R17884,BM,PINELLAS
+Florida,,,,PINELLAS
+Florida,"* Jordan, Joseph",180632,WM,VOLUSIA
+Florida,,,,VOLUSIA
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,,,,BROWARD
+Florida,"Okafor, Bessman",X46345,BM,ORANGE
+Florida,"Cozzie, Steven",135997,WM,WALTON
+Florida,"Bell, Jesse",136905,WM,LAFAYETTE
+Florida,"Sexton, John",U21898,WM,PASCO
+Florida,"Bargo, Michael",U41472,WM,MARION
+Florida,"Cruz, Christian",D51268,WM,VOLUSIA
+Florida,"Williams, Donald",U13479,WM,LAKE
+Florida,"Truehill, Quentin",148538,BM,ST. JOHNS
+Florida,"Morris, Dontae",T36280,BM,HILLSBOROUGH
+Florida,,,,HILLSBOROUGH
+Florida,,,,HILLSBOROUGH
+Florida,"Craven, Daniel",V24323,WM,JACKSON
+Florida,"Tundidor, Randy",L97205,WM,BROWARD
+Florida,"Covington, Edward",R56925,WM,HILLSBOROUGH
+Florida,,,,HILLSBOROUGH
+Florida,,,,HILLSBOROUGH
+Florida,"* Andres, Rafael",182201,WM,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,,,,MIAMI-DADE
+Florida,"Craft, Robert",C00181,WM,COLUMBIA
+Florida,"Deviney, Randall",132862,WM,DUVAL
+Florida,"Tisdale, Eriese",W34427,BM,ST. LUCIE
+Florida,"Wall, Craig",140726,WM,PINELLAS
+Florida,,,,PINELLAS
+Florida,"Damas, Mesac",Y63399,BM,COLLIER
+Florida,,,,COLLIER
+Florida,,,,COLLIER
+Florida,,,,COLLIER
+Florida,,,,COLLIER
+Florida,,,,COLLIER
+Florida,"Bush, Sean",D24647,BM,ST. JOHNS
+Florida,"Smiley, Benjamin",T72309,BM,POLK
+Florida,"Smith, Donald",986205,WM,DUVAL
+Florida,"Colley, James",Y80029,WM,ST. JOHNS
+Florida,,,,ST. JOHNS
+Florida,"Alcegaire, Johnathan",M61417,BM,POLK
+Florida,,,,POLK
+Florida,,,,POLK
+Florida,"Sievers, Mark",J80689,WM,LEE
+Florida,"Gordon, Michael",H07698,BM,POLK
+Florida,,,,POLK
+Florida,"Ritchie, Granville",T85161,BM,HILLSBOROUGH
+Florida,"Clay, Derrick",Y35920,WM,HAMILTON
+Florida,"Joseph, Marlin",W49706,BM,PALM BEACH
+Florida,,,,PALM BEACH
+Florida,"Figueroa sanabria, Reynald",D46851,HM,PINELLAS
+Florida,,,,PINELLAS
+Florida,"Loyd, Markeith",380384,BM,ORANGE
+Florida,"Miller, Everett",W91529,BM,OSCEOLA
+Florida,,,,OSCEOLA
+Florida,"Roberts, William",908378,WM,LAKE
+Florida,"Johnson, Tyrone",Q51346,BM,HILLSBOROUGH
+Florida,"Wilson, Mark",G19924,WM,PUTNAM
+Florida,,,,PUTNAM
+Florida,"Jones, Michael",X90752,WM,MARION
+Florida,,,,MARION
+Florida,,,,MARION
+Florida,,,,MARION
+Florida,"Zieler, Joseph",139263,WM,LEE
+Florida,,,,LEE
+Florida,"Wolf, Steven",K21801,WM,MONROE
+Florida,"Lorenzo, Steven",G71750,WM,HILLSBOROUGH
+Florida,,,,HILLSBOROUGH
+Florida,"Avsenew, Peter",K05966,WM,BROWARD
+Florida,,,,BROWARD
+Florida,"Hunt, Michael",K06976,BM,BAY
+Florida,"Fishburne, Markas",S91753,BM,DUVAL
+Florida,"Rivera, Julio",Q42366,HM,VOLUSIA
+Florida,"Mcdowell, Patrick",H70491,WM,NASSAU
+Florida,"Wilson, Wade",N26450,WM,LEE
+Florida,,,,LEE
+Florida,"Xaver, Zephen",H82564,WM,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,,,,HIGHLANDS
+Florida,"Ables, Joseph",492679,WM,HIGHLANDS
+Florida,"Cole, Ryan",Y60438,WM,CHARLOTTE
+Florida,"Soto-escalera, Jose",K50850,HM,ST. LUCIE
+Florida,,,,ST. LUCIE
+Florida,"Faison, Donovan",Q52937,BM,SEMINOLE
+Florida,,,,SEMINOLE
+Florida,"Waldon, Marcelle",H36662,BM,POLK
+Florida,,,,POLK
